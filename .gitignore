@@ -1,0 +1,20 @@
+#env stuff
+.venv/
+__pycache__/
+*.pyc
+
+# model weights
+*.pkl
+*.pth
+*.pt
+
+# raw datasets and large videos
+*.zip
+*.mp4
+data/
+datasets/
+pretrained_models/
+
+# generated videos
+recursive_output/
+results/videos/

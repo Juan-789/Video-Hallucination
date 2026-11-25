@@ -72,6 +72,17 @@ def tensor_to_frame(tensor):
         .numpy()
     )
 
+def tensor_to_bgr(tensor):
+    return (
+        tensor[0]
+            .clamp(0, 1)
+            .permute(1, 2, 0)
+            .mul(255)
+            .byte()
+            .cpu()
+            .numpy()
+    )
+
 def predict_next_frame(frame_a, frame_b):
     # both inputs are float32 tensors on the GPU
     x = torch.cat([frame_a, frame_b], dim=1)

@@ -1,0 +1,48 @@
+{
+  "capture": "C:\\Users\\juana\\Desktop\\Melquiades\\captures\\run_001",
+  "metadata": {
+    "timestamp_origin": "display startup monotonic clock",
+    "timestamp_measurement": "decoder completion before display",
+    "recording_start_ms": 26234,
+    "recording_stop_ms": 29907,
+    "nominal_source_fps": 15,
+    "frame_width": 2560,
+    "frame_height": 1440,
+    "successful_frames": 28,
+    "dropped_frames": 0,
+    "recording_queue_drops": 0,
+    "display_channel_drops": 0
+  },
+  "checkpoint": "C:\\Users\\juana\\Desktop\\CVPR2023-DMVFN\\pretrained_models\\dmvfn_vimeo.pkl",
+  "checkpoint_sha256": "a0cbbb1a4f37433e2e4706c125f262fbdae31d3c7dfcec3dca78d2f9ec6654d8",
+  "seed": 1234,
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "input_size": [
+    448,
+    256
+  ],
+  "predictions": 11,
+  "load_ms": 596.9921,
+  "warmup_ms": 448.5393,
+  "seed_preprocess_ms": 2.3531,
+  "first_inference_ms": 17.2075,
+  "first_cpu_available_ms": 34.7608,
+  "mean_inference_ms": 9.83779090909091,
+  "median_inference_ms": 8.645,
+  "p95_inference_ms": 15.2747,
+  "max_inference_ms": 17.2075,
+  "cumulative_inference_ms": 108.21569999999998,
+  "retries": 0,
+  "deadline_counts": {
+    "15fps_delay_0ms": 11,
+    "15fps_delay_66.7ms": 10,
+    "30fps_delay_0ms": 10,
+    "30fps_delay_66.7ms": 7,
+    "recorded_timestamps": 11
+  },
+  "deadline_assumption": "All deadlines start at last seed; preprocessing and detection delay included; CPU availability is measured after preprocessing.",
+  "video_fps": 15,
+  "video_note": "Constant-rate visualization; use CSV timestamps for horizons."
+}

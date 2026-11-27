@@ -1,0 +1,209 @@
+{
+  "capture": "C:\\Users\\juana\\Desktop\\Melquiades\\captures\\run_005",
+  "metadata": {
+    "timestamp_origin": "display startup monotonic clock",
+    "timestamp_measurement": "decoder completion before display",
+    "recording_start_ms": 1389578,
+    "recording_stop_ms": 1450175,
+    "nominal_source_fps": 15,
+    "frame_width": 960,
+    "frame_height": 540,
+    "successful_frames": 79,
+    "dropped_frames": 0,
+    "recording_queue_drops": 0,
+    "display_channel_drops": 0
+  },
+  "issues": [],
+  "model": null,
+  "settings": {
+    "timestamp_threshold_ms": 250.0,
+    "assume_id_steps": false,
+    "max_missing": 60,
+    "detection_delay_ms": 66.7,
+    "video_fps": 15.0,
+    "benchmark_normal": false
+  },
+  "assumptions": "Adjacent CSV gaps are observed intervals, not confirmed network losses. ID positions and linearly interpolated times are assumptions; nominal FPS does not establish either. Unavailable recording rows are not network loss. Video samples a held timeline at constant rate.",
+  "events": [
+    {
+      "event": 1,
+      "previous_index": 1,
+      "recovery_index": 2,
+      "previous_id": 40625,
+      "recovery_id": 41311,
+      "start_ms": 1374890,
+      "observed_end_ms": 1398490,
+      "recovery_ms": 1398490,
+      "observed_interval_ms": 23600,
+      "id_delta": 686,
+      "triggers": [
+        "transport_id_discontinuity",
+        "timestamp_threshold"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    },
+    {
+      "event": 2,
+      "previous_index": 16,
+      "recovery_index": 17,
+      "previous_id": 41325,
+      "recovery_id": 41520,
+      "start_ms": 1398933,
+      "observed_end_ms": 1405543,
+      "recovery_ms": 1405543,
+      "observed_interval_ms": 6610,
+      "id_delta": 195,
+      "triggers": [
+        "transport_id_discontinuity",
+        "timestamp_threshold"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    },
+    {
+      "event": 3,
+      "previous_index": 17,
+      "recovery_index": 18,
+      "previous_id": 41520,
+      "recovery_id": 41521,
+      "start_ms": 1405543,
+      "observed_end_ms": 1406209,
+      "recovery_ms": 1406209,
+      "observed_interval_ms": 666,
+      "id_delta": 1,
+      "triggers": [
+        "timestamp_threshold"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    },
+    {
+      "event": 4,
+      "previous_index": 26,
+      "recovery_index": 27,
+      "previous_id": 41529,
+      "recovery_id": 41531,
+      "start_ms": 1406236,
+      "observed_end_ms": 1406240,
+      "recovery_ms": 1406240,
+      "observed_interval_ms": 4,
+      "id_delta": 2,
+      "triggers": [
+        "transport_id_discontinuity"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    },
+    {
+      "event": 5,
+      "previous_index": 32,
+      "recovery_index": 33,
+      "previous_id": 41536,
+      "recovery_id": 41539,
+      "start_ms": 1406247,
+      "observed_end_ms": 1406253,
+      "recovery_ms": 1406253,
+      "observed_interval_ms": 6,
+      "id_delta": 3,
+      "triggers": [
+        "transport_id_discontinuity"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    },
+    {
+      "event": 6,
+      "previous_index": 40,
+      "recovery_index": 41,
+      "previous_id": 41546,
+      "recovery_id": 41785,
+      "start_ms": 1406384,
+      "observed_end_ms": 1414682,
+      "recovery_ms": 1414682,
+      "observed_interval_ms": 8298,
+      "id_delta": 239,
+      "triggers": [
+        "transport_id_discontinuity",
+        "timestamp_threshold"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    },
+    {
+      "event": 7,
+      "previous_index": 47,
+      "recovery_index": 48,
+      "previous_id": 41791,
+      "recovery_id": 42256,
+      "start_ms": 1414870,
+      "observed_end_ms": 1430866,
+      "recovery_ms": 1430866,
+      "observed_interval_ms": 15996,
+      "id_delta": 465,
+      "triggers": [
+        "transport_id_discontinuity",
+        "timestamp_threshold"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    },
+    {
+      "event": 8,
+      "previous_index": 49,
+      "recovery_index": 50,
+      "previous_id": 42257,
+      "recovery_id": 42494,
+      "start_ms": 1430907,
+      "observed_end_ms": 1438949,
+      "recovery_ms": 1438949,
+      "observed_interval_ms": 8042,
+      "id_delta": 237,
+      "triggers": [
+        "transport_id_discontinuity",
+        "timestamp_threshold"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    }
+  ],
+  "right_censored_interval": {
+    "last_row_id": 42522,
+    "last_row_ms": 1439854,
+    "recording_stop_ms": 1450175,
+    "elapsed_ms": 10321,
+    "cause": "uncertain",
+    "recovery_ms": null,
+    "estimated_positions": null,
+    "reconstructable": false,
+    "reason": "No observed recovery or justified missing positions"
+  },
+  "observed_interruption_candidates": 9,
+  "reconstructable_interruptions": 0,
+  "generated_predictions": 0,
+  "deadline_counts": {
+    "meets_15fps_immediate": 0,
+    "meets_15fps_delayed": 0,
+    "meets_30fps_immediate": 0,
+    "meets_30fps_delayed": 0,
+    "meets_interpolated_immediate": 0,
+    "meets_interpolated_delayed": 0
+  },
+  "inference_stats_ms": null
+}

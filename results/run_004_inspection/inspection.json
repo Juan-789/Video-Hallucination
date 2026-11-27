@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "timestamp_origin": "display startup monotonic clock",
+    "timestamp_measurement": "decoder completion before display",
+    "recording_start_ms": 649787,
+    "recording_stop_ms": 654924,
+    "nominal_source_fps": 15,
+    "frame_width": 960,
+    "frame_height": 540,
+    "successful_frames": 3,
+    "dropped_frames": 0,
+    "recording_queue_drops": 0,
+    "display_channel_drops": 0
+  },
+  "row_count": 3,
+  "recorded_true": 3,
+  "seed_rows": [
+    {
+      "frame_id": "18985",
+      "timestamp_ms": "649748",
+      "role": "seed",
+      "filename": "seeds/frame_0000018985.ppm",
+      "recorded": "true"
+    },
+    {
+      "frame_id": "18986",
+      "timestamp_ms": "649783",
+      "role": "seed",
+      "filename": "seeds/frame_0000018986.ppm",
+      "recorded": "true"
+    }
+  ],
+  "first_actual": {
+    "frame_id": "18987",
+    "timestamp_ms": "649813",
+    "role": "actual",
+    "filename": "actual/frame_0000018987.ppm",
+    "recorded": "true"
+  },
+  "final_row": {
+    "frame_id": "18987",
+    "timestamp_ms": "649813",
+    "role": "actual",
+    "filename": "actual/frame_0000018987.ppm",
+    "recorded": "true"
+  },
+  "image_issues": [],
+  "discontinuities": [],
+  "interval_ms": {
+    "min": 30,
+    "median": 32.5,
+    "max": 35
+  },
+  "note": "Transport ID gaps and decoder timestamps do not establish network loss or missed source captures."
+}

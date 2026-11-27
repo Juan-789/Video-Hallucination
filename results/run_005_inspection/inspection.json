@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "timestamp_origin": "display startup monotonic clock",
+    "timestamp_measurement": "decoder completion before display",
+    "recording_start_ms": 1389578,
+    "recording_stop_ms": 1450175,
+    "nominal_source_fps": 15,
+    "frame_width": 960,
+    "frame_height": 540,
+    "successful_frames": 79,
+    "dropped_frames": 0,
+    "recording_queue_drops": 0,
+    "display_channel_drops": 0
+  },
+  "row_count": 79,
+  "recorded_true": 79,
+  "seed_rows": [
+    {
+      "frame_id": "40624",
+      "timestamp_ms": "1374859",
+      "role": "seed",
+      "filename": "seeds/frame_0000040624.ppm",
+      "recorded": "true"
+    },
+    {
+      "frame_id": "40625",
+      "timestamp_ms": "1374890",
+      "role": "seed",
+      "filename": "seeds/frame_0000040625.ppm",
+      "recorded": "true"
+    }
+  ],
+  "first_actual": {
+    "frame_id": "41311",
+    "timestamp_ms": "1398490",
+    "role": "actual",
+    "filename": "actual/frame_0000041311.ppm",
+    "recorded": "true"
+  },
+  "final_row": {
+    "frame_id": "42522",
+    "timestamp_ms": "1439854",
+    "role": "actual",
+    "filename": "actual/frame_0000042522.ppm",
+    "recorded": "true"
+  },
+  "image_issues": [],
+  "discontinuities": [
+    {
+      "previous_id": "40625",
+      "frame_id": "41311",
+      "id_delta": 686,
+      "elapsed_ms": 23600
+    },
+    {
+      "previous_id": "41325",
+      "frame_id": "41520",
+      "id_delta": 195,
+      "elapsed_ms": 6610
+    },
+    {
+      "previous_id": "41529",
+      "frame_id": "41531",
+      "id_delta": 2,
+      "elapsed_ms": 4
+    },
+    {
+      "previous_id": "41536",
+      "frame_id": "41539",
+      "id_delta": 3,
+      "elapsed_ms": 6
+    },
+    {
+      "previous_id": "41546",
+      "frame_id": "41785",
+      "id_delta": 239,
+      "elapsed_ms": 8298
+    },
+    {
+      "previous_id": "41791",
+      "frame_id": "42256",
+      "id_delta": 465,
+      "elapsed_ms": 15996
+    },
+    {
+      "previous_id": "42257",
+      "frame_id": "42494",
+      "id_delta": 237,
+      "elapsed_ms": 8042
+    }
+  ],
+  "interval_ms": {
+    "min": 1,
+    "median": 31.0,
+    "max": 23600
+  },
+  "note": "Transport ID gaps and decoder timestamps do not establish network loss or missed source captures."
+}

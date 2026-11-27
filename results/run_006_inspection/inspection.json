@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "timestamp_origin": "display startup monotonic clock",
+    "timestamp_measurement": "decoder completion before display",
+    "recording_start_ms": 49119,
+    "recording_stop_ms": 82490,
+    "nominal_source_fps": 15,
+    "frame_width": 960,
+    "frame_height": 540,
+    "successful_frames": 881,
+    "dropped_frames": 0,
+    "recording_queue_drops": 0,
+    "display_channel_drops": 0
+  },
+  "row_count": 881,
+  "recorded_true": 881,
+  "seed_rows": [
+    {
+      "frame_id": "426",
+      "timestamp_ms": "49073",
+      "role": "seed",
+      "filename": "seeds/frame_0000000426.ppm",
+      "recorded": "true"
+    },
+    {
+      "frame_id": "427",
+      "timestamp_ms": "49104",
+      "role": "seed",
+      "filename": "seeds/frame_0000000427.ppm",
+      "recorded": "true"
+    }
+  ],
+  "first_actual": {
+    "frame_id": "428",
+    "timestamp_ms": "49154",
+    "role": "actual",
+    "filename": "actual/frame_0000000428.ppm",
+    "recorded": "true"
+  },
+  "final_row": {
+    "frame_id": "1420",
+    "timestamp_ms": "82464",
+    "role": "actual",
+    "filename": "actual/frame_0000001420.ppm",
+    "recorded": "true"
+  },
+  "image_issues": [],
+  "discontinuities": [
+    {
+      "previous_id": "520",
+      "frame_id": "545",
+      "id_delta": 25,
+      "elapsed_ms": 863
+    },
+    {
+      "previous_id": "925",
+      "frame_id": "927",
+      "id_delta": 2,
+      "elapsed_ms": 32
+    },
+    {
+      "previous_id": "934",
+      "frame_id": "964",
+      "id_delta": 30,
+      "elapsed_ms": 1103
+    },
+    {
+      "previous_id": "994",
+      "frame_id": "996",
+      "id_delta": 2,
+      "elapsed_ms": 24
+    },
+    {
+      "previous_id": "1203",
+      "frame_id": "1234",
+      "id_delta": 31,
+      "elapsed_ms": 1057
+    },
+    {
+      "previous_id": "1264",
+      "frame_id": "1294",
+      "id_delta": 30,
+      "elapsed_ms": 992
+    }
+  ],
+  "interval_ms": {
+    "min": 2,
+    "median": 33.0,
+    "max": 1103
+  },
+  "note": "Transport ID gaps and decoder timestamps do not establish network loss or missed source captures."
+}

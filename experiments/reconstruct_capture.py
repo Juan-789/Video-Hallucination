@@ -92,6 +92,7 @@ def main():
     p.add_argument("--video-fps", type=float, default=15)
     p.add_argument("--seed", type=int, default=1234)
     p.add_argument("--benchmark-normal", action="store_true")
+    p.add_argument("--demo-time-grid", action="store_true", help="Simulate predictions at video FPS inside observed gaps")
     args = p.parse_args()
     if args.timestamp_threshold_ms <= 0 or args.max_missing < 1 or args.detection_delay_ms < 0 or args.video_fps <= 0:
         p.error("Invalid threshold, maximum, delay, or video rate")
@@ -107,6 +108,18 @@ def main():
                 issues.append(f"Row {index+2}: unreadable or inconsistent image {row['filename']}")
                 row["available"] = False
     events = find_interruptions(rows, args.timestamp_threshold_ms, args.assume_id_steps, args.max_missing)
+    if args.demo_time_grid:
+        for event in events:
+            index = event["recovery_index"]
+            seeds_valid = (index >= 2 and rows[index-2]["available"] and rows[index-1]["available"] and
+                           (rows[index-1]["frame_id"] - rows[index-2]["frame_id"]) % 2**32 == 1)
+            count = max(0, int(event["observed_interval_ms"] * args.video_fps / 1000) - 1)
+            eligible = (event["observed_interval_ms"] > args.timestamp_threshold_ms and
+                        seeds_valid and rows[index]["available"] and 0 < count <= args.max_missing)
+            event["estimated_positions"] = count if eligible else None
+            event["reconstructable"] = eligible
+            event["unreconstructable_reason"] = "" if eligible else "No eligible timed gap or valid seeds"
+            event["position_basis"] = "simulated uniform time grid, not source frame positions"
     stop_ms = metadata.get("recording_stop_ms")
     censored = None
     if stop_ms is not None:
@@ -180,7 +193,7 @@ def main():
                     cumulative += inference
                     available = (end-begin)/1e6
                     position_ms = event["start_ms"] + event["observed_interval_ms"] * step / (event["estimated_positions"]+1)
-                    timing = dict(event=event["event"], step=step, assumed_frame_id=(event["previous_id"]+step) % 2**32,
+                    timing = dict(event=event["event"], step=step, assumed_frame_id=None if args.demo_time_grid else (event["previous_id"]+step) % 2**32,
                                   assumed_timestamp_ms=position_ms, inference_ms=inference, postprocess_ms=(end-inferred)/1e6,
                                   cumulative_inference_ms=cumulative, cpu_availability_ms=available, seed_preprocessing_ms=preprocessing, retries=retries)
                     for fps in (15, 30):
@@ -233,7 +246,12 @@ def main():
                 current = frame
                 index += 1
             if held is not None:
-                writer.write(np.hstack([held, current]))
+                panels = np.hstack([held, current])
+                if args.demo_time_grid:
+                    for x, label in ((5, "RECEIVED / HOLD"), (WIDTH+5, "DMVFN DEMO" if kind == "prediction" else "RECEIVED")):
+                        cv2.putText(panels, label, (x, 20), cv2.FONT_HERSHEY_SIMPLEX, .45, (0, 0, 0), 3)
+                        cv2.putText(panels, label, (x, 20), cv2.FONT_HERSHEY_SIMPLEX, .45, (255, 255, 255), 1)
+                writer.write(panels)
         if not censored and timeline[-1][1] == "actual" and (first + int((last-first)*args.video_fps/1000)*1000/args.video_fps) < last:
             writer.write(np.hstack([timeline[-1][2], timeline[-1][2]]))
         writer.release()
@@ -247,7 +265,7 @@ def main():
     summary = dict(capture=str(args.capture.resolve()), metadata=metadata, issues=issues, model=model_info,
                    settings=dict(timestamp_threshold_ms=args.timestamp_threshold_ms, assume_id_steps=args.assume_id_steps,
                                  max_missing=args.max_missing, detection_delay_ms=args.detection_delay_ms, video_fps=args.video_fps,
-                                 benchmark_normal=args.benchmark_normal),
+                                 benchmark_normal=args.benchmark_normal, demo_time_grid=args.demo_time_grid),
                    assumptions="Adjacent CSV gaps are observed intervals, not confirmed network losses. ID positions and linearly interpolated times are assumptions; nominal FPS does not establish either. Unavailable recording rows are not network loss. Video samples a held timeline at constant rate.",
                    events=events, right_censored_interval=censored, observed_interruption_candidates=len(events)+(1 if censored else 0), reconstructable_interruptions=len(valid_events),
                    generated_predictions=len(timings), deadline_counts=deadline_counts,

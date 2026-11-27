@@ -18,3 +18,5 @@ pretrained_models/
 # generated videos
 recursive_output/
 results/videos/
+results/**/predicted/
+*.ppm

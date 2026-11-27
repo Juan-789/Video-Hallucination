@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "timestamp_origin": "display startup monotonic clock",
+    "timestamp_measurement": "decoder completion before display",
+    "recording_start_ms": 68299,
+    "recording_stop_ms": 78235,
+    "nominal_source_fps": 15,
+    "frame_width": 960,
+    "frame_height": 540,
+    "successful_frames": 291,
+    "dropped_frames": 0,
+    "recording_queue_drops": 0,
+    "display_channel_drops": 0
+  },
+  "row_count": 291,
+  "recorded_true": 291,
+  "seed_rows": [
+    {
+      "frame_id": "347",
+      "timestamp_ms": "68231",
+      "role": "seed",
+      "filename": "seeds/frame_0000000347.ppm",
+      "recorded": "true"
+    },
+    {
+      "frame_id": "348",
+      "timestamp_ms": "68261",
+      "role": "seed",
+      "filename": "seeds/frame_0000000348.ppm",
+      "recorded": "true"
+    }
+  ],
+  "first_actual": {
+    "frame_id": "349",
+    "timestamp_ms": "68295",
+    "role": "actual",
+    "filename": "actual/frame_0000000349.ppm",
+    "recorded": "true"
+  },
+  "final_row": {
+    "frame_id": "644",
+    "timestamp_ms": "78180",
+    "role": "actual",
+    "filename": "actual/frame_0000000644.ppm",
+    "recorded": "true"
+  },
+  "image_issues": [],
+  "discontinuities": [
+    {
+      "previous_id": "391",
+      "frame_id": "393",
+      "id_delta": 2,
+      "elapsed_ms": 3
+    },
+    {
+      "previous_id": "406",
+      "frame_id": "408",
+      "id_delta": 2,
+      "elapsed_ms": 3
+    },
+    {
+      "previous_id": "424",
+      "frame_id": "426",
+      "id_delta": 2,
+      "elapsed_ms": 2
+    },
+    {
+      "previous_id": "449",
+      "frame_id": "451",
+      "id_delta": 2,
+      "elapsed_ms": 24
+    },
+    {
+      "previous_id": "453",
+      "frame_id": "455",
+      "id_delta": 2,
+      "elapsed_ms": 5
+    },
+    {
+      "previous_id": "563",
+      "frame_id": "566",
+      "id_delta": 3,
+      "elapsed_ms": 5
+    }
+  ],
+  "interval_ms": {
+    "min": 1,
+    "median": 19.0,
+    "max": 661
+  },
+  "note": "Transport ID gaps and decoder timestamps do not establish network loss or missed source captures."
+}

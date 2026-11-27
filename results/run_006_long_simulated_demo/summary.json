@@ -1,0 +1,85 @@
+{
+  "capture": "C:\\Users\\juana\\Desktop\\Video-Hallucination\\results\\run_006_long_simulated_capture",
+  "metadata": {
+    "timestamp_origin": "display startup monotonic clock",
+    "timestamp_measurement": "decoder completion before display",
+    "recording_start_ms": 49119,
+    "recording_stop_ms": 82490,
+    "nominal_source_fps": 15,
+    "frame_width": 960,
+    "frame_height": 540,
+    "successful_frames": 3,
+    "dropped_frames": 0,
+    "recording_queue_drops": 0,
+    "display_channel_drops": 0,
+    "synthetic": true,
+    "description": "Simulated interruption; intermediate recording frames deliberately withheld. IDs and positions are artificial.",
+    "source": "C:\\Users\\juana\\Desktop\\Melquiades\\captures\\run_006"
+  },
+  "issues": [],
+  "model": {
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "torch_version": "2.14.1+cu130",
+    "cuda_version": "13.0",
+    "checkpoint": "C:\\Users\\juana\\Desktop\\CVPR2023-DMVFN\\pretrained_models\\dmvfn_vimeo.pkl",
+    "checkpoint_sha256": "a0cbbb1a4f37433e2e4706c125f262fbdae31d3c7dfcec3dca78d2f9ec6654d8",
+    "seed": 1234,
+    "load_ms": 932.1306,
+    "warmup_ms": 740.6728,
+    "input_size": [
+      448,
+      256
+    ]
+  },
+  "settings": {
+    "timestamp_threshold_ms": 250.0,
+    "assume_id_steps": true,
+    "max_missing": 1000,
+    "detection_delay_ms": 0,
+    "video_fps": 15.0,
+    "benchmark_normal": false
+  },
+  "assumptions": "Adjacent CSV gaps are observed intervals, not confirmed network losses. ID positions and linearly interpolated times are assumptions; nominal FPS does not establish either. Unavailable recording rows are not network loss. Video samples a held timeline at constant rate.",
+  "events": [
+    {
+      "event": 1,
+      "previous_index": 1,
+      "recovery_index": 2,
+      "previous_id": 101,
+      "recovery_id": 601,
+      "start_ms": 49104,
+      "observed_end_ms": 82464,
+      "recovery_ms": 82464,
+      "observed_interval_ms": 33360,
+      "id_delta": 500,
+      "triggers": [
+        "transport_id_discontinuity",
+        "timestamp_threshold"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": 499,
+      "reconstructable": true,
+      "unreconstructable_reason": "",
+      "seed_preprocessing_ms": 39.7436,
+      "instrumented_rollout_ms": 5634.9761
+    }
+  ],
+  "right_censored_interval": null,
+  "observed_interruption_candidates": 1,
+  "reconstructable_interruptions": 1,
+  "generated_predictions": 499,
+  "deadline_counts": {
+    "meets_15fps_immediate": 498,
+    "meets_15fps_delayed": 498,
+    "meets_30fps_immediate": 497,
+    "meets_30fps_delayed": 497,
+    "meets_interpolated_immediate": 498,
+    "meets_interpolated_delayed": 498
+  },
+  "inference_stats_ms": {
+    "mean": 10.982849298597195,
+    "median": 10.4283,
+    "p95": 17.414529999999996,
+    "maximum": 24.3369
+  }
+}

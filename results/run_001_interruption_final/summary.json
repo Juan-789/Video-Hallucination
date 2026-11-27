@@ -1,0 +1,60 @@
+{
+  "capture": "C:\\Users\\juana\\Desktop\\Melquiades\\captures\\run_001",
+  "metadata": {
+    "timestamp_origin": "display startup monotonic clock",
+    "timestamp_measurement": "decoder completion before display",
+    "recording_start_ms": 26234,
+    "recording_stop_ms": 29907,
+    "nominal_source_fps": 15,
+    "frame_width": 2560,
+    "frame_height": 1440,
+    "successful_frames": 28,
+    "dropped_frames": 0,
+    "recording_queue_drops": 0,
+    "display_channel_drops": 0
+  },
+  "issues": [],
+  "model": null,
+  "settings": {
+    "timestamp_threshold_ms": 250.0,
+    "assume_id_steps": false,
+    "max_missing": 60,
+    "detection_delay_ms": 0,
+    "video_fps": 15.0,
+    "benchmark_normal": false
+  },
+  "assumptions": "Adjacent CSV gaps are observed intervals, not confirmed network losses. ID positions and linearly interpolated times are assumptions; nominal FPS does not establish either. Unavailable recording rows are not network loss. Video samples a held timeline at constant rate.",
+  "events": [
+    {
+      "event": 1,
+      "previous_index": 10,
+      "recovery_index": 11,
+      "previous_id": 149,
+      "recovery_id": 150,
+      "start_ms": 27485,
+      "observed_end_ms": 27755,
+      "recovery_ms": 27755,
+      "observed_interval_ms": 270,
+      "id_delta": 1,
+      "triggers": [
+        "timestamp_threshold"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    }
+  ],
+  "observed_interruption_candidates": 1,
+  "reconstructable_interruptions": 0,
+  "generated_predictions": 0,
+  "deadline_counts": {
+    "meets_15fps_immediate": 0,
+    "meets_15fps_delayed": 0,
+    "meets_30fps_immediate": 0,
+    "meets_30fps_delayed": 0,
+    "meets_interpolated_immediate": 0,
+    "meets_interpolated_delayed": 0
+  },
+  "inference_stats_ms": null
+}

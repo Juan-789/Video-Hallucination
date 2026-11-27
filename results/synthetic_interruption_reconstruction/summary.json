@@ -1,0 +1,116 @@
+{
+  "capture": "C:\\Users\\juana\\Desktop\\Video-Hallucination\\results\\synthetic_interruption_capture",
+  "metadata": {
+    "frame_width": 448,
+    "frame_height": 256,
+    "nominal_source_fps": 10,
+    "successful_frames": 6,
+    "dropped_frames": 1,
+    "recording_queue_drops": 1,
+    "display_channel_drops": 0,
+    "synthetic": true,
+    "description": "Synthetic omitted IDs and a synthetic recording failure; no network loss is asserted.",
+    "source": "C:\\Users\\juana\\Desktop\\Melquiades\\captures\\run_001"
+  },
+  "issues": [
+    "Row 5: unrecorded or missing file frame_006.png"
+  ],
+  "model": {
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "torch_version": "2.14.1+cu130",
+    "cuda_version": "13.0",
+    "checkpoint": "C:\\Users\\juana\\Desktop\\CVPR2023-DMVFN\\pretrained_models\\dmvfn_vimeo.pkl",
+    "checkpoint_sha256": "a0cbbb1a4f37433e2e4706c125f262fbdae31d3c7dfcec3dca78d2f9ec6654d8",
+    "seed": 1234,
+    "load_ms": 690.2527,
+    "warmup_ms": 972.1719,
+    "input_size": [
+      448,
+      256
+    ]
+  },
+  "settings": {
+    "timestamp_threshold_ms": 350.0,
+    "assume_id_steps": true,
+    "max_missing": 60,
+    "detection_delay_ms": 66.7,
+    "video_fps": 10.0
+  },
+  "assumptions": "Adjacent CSV gaps are observed intervals, not confirmed network losses. ID positions and linearly interpolated times are assumptions; nominal FPS does not establish either. Unavailable recording rows are not network loss. Video samples a held timeline at constant rate.",
+  "events": [
+    {
+      "event": 1,
+      "previous_index": 1,
+      "recovery_index": 2,
+      "previous_id": 101,
+      "recovery_id": 105,
+      "start_ms": 1100,
+      "recovery_ms": 1500,
+      "observed_interval_ms": 400,
+      "id_delta": 4,
+      "triggers": [
+        "transport_id_discontinuity",
+        "timestamp_threshold"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": 3,
+      "reconstructable": true,
+      "unreconstructable_reason": "",
+      "seed_preprocessing_ms": 17.6683
+    },
+    {
+      "event": 2,
+      "previous_index": 2,
+      "recovery_index": 3,
+      "previous_id": 105,
+      "recovery_id": 106,
+      "start_ms": 1500,
+      "recovery_ms": 1600,
+      "observed_interval_ms": 100,
+      "id_delta": 1,
+      "triggers": [
+        "recording_unavailable"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": null,
+      "reconstructable": false,
+      "unreconstructable_reason": "No justified bounded ID-position estimate"
+    },
+    {
+      "event": 3,
+      "previous_index": 3,
+      "recovery_index": 4,
+      "previous_id": 106,
+      "recovery_id": 109,
+      "start_ms": 1600,
+      "recovery_ms": 1900,
+      "observed_interval_ms": 300,
+      "id_delta": 3,
+      "triggers": [
+        "transport_id_discontinuity",
+        "recording_unavailable"
+      ],
+      "cause": "uncertain",
+      "estimated_positions": 2,
+      "reconstructable": false,
+      "unreconstructable_reason": "Two consecutive available seed rows required"
+    }
+  ],
+  "observed_interruption_candidates": 3,
+  "reconstructable_interruptions": 1,
+  "generated_predictions": 3,
+  "deadline_counts": {
+    "meets_15fps_immediate": 3,
+    "meets_15fps_delayed": 2,
+    "meets_30fps_immediate": 2,
+    "meets_30fps_delayed": 0,
+    "meets_interpolated_immediate": 3,
+    "meets_interpolated_delayed": 2
+  },
+  "inference_stats_ms": {
+    "mean": 10.988433333333333,
+    "median": 11.3645,
+    "p95": 12.66509,
+    "maximum": 12.8096
+  }
+}
